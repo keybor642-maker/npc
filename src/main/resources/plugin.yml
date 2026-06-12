@@ -1,0 +1,21 @@
+name: NPCPlugin
+version: 1.0.0
+main: mc.mkay.npc.NPCPlugin
+api-version: '1.21'
+description: Combat NPCs for Bloom SMP
+author: mkaymc
+
+commands:
+  spawnnpc:
+    description: Spawn combat NPCs
+    usage: /spawnnpc <iron|diamond|prot2|prot3|prot4> <amount> [visible|invis|random]
+    permission: npc.admin
+  clearnpcs:
+    description: Remove all NPCs
+    usage: /clearnpcs
+    permission: npc.admin
+
+permissions:
+  npc.admin:
+    description: Admin NPC commands
+    default: op
